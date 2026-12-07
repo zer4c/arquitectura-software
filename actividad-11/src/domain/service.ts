@@ -1,4 +1,5 @@
-import type { User, UserRepository } from './repository';
+import type { UserRepository } from './user-repository';
+import type { User } from './user';
 
 export class UserService {
   private nextId = 1;

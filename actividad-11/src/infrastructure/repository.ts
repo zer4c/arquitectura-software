@@ -1,14 +1,5 @@
-export interface User {
-  readonly id: number;
-  readonly name: string;
-}
-
-export interface UserRepository {
-  save(user: User): void;
-  findAll(): User[];
-  findByName(name: string): User | undefined;
-  removeByName(name: string): void;
-}
+import type { UserRepository } from '../domain/user-repository';
+import type { User } from '../domain/user';
 
 export class InMemoryUserRepository implements UserRepository {
   private readonly users: User[] = [];

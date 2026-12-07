@@ -1,7 +1,7 @@
-import type { User } from './repository';
+import type { UserService } from '../domain/service';
+import type { User } from '../domain/user';
 import { ResponseBuilder } from './response-builder';
 import type { Response } from './response-builder';
-import type { UserService } from './service';
 import { ValidateName } from './validation';
 
 export class UserController {
