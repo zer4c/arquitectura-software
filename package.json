@@ -4,7 +4,10 @@
   "private": true,
   "scripts": {
     "build": "tsc",
-    "start": "pnpm run build && node dist/main.js"
+    "start": "pnpm run start:11",
+    "start:11": "pnpm run build && node dist/actividad-11/src/main.js",
+    "start:10": "pnpm run build && node dist/actividad-10/src/main.js",
+    "start:8": "pnpm run build && node dist/actividad-8/src/main.js"
   },
   "devDependencies": {
     "typescript": "^5.9.3"
